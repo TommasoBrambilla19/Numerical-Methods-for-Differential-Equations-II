@@ -4,7 +4,7 @@ This repository contains computational implementations and lab reports developed
 
 The projects focus on advanced numerical techniques for solving partial differential equations (PDEs), primarily exploring the theory, implementation, and error analysis of the Finite Element Method (FEM) and Discontinuous Galerkin (DG) methods.
 
-**Co-author:** Matilde Reina (Lab 2)
+
 
 ---
 
